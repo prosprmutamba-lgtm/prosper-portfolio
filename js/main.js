@@ -494,14 +494,16 @@ function initPortfolio() {
     });
   });
 
-  // Open modal on portfolio card click
-  document.querySelectorAll('.portfolio-card').forEach(card => {
-    card.addEventListener('click', () => {
-      const item  = card.closest('.portfolio-item');
-      const index = parseInt(item.dataset.index, 10);
-      openModal(index);
+  // Use one delegated click handler so every current or future card opens reliably.
+  const grid = document.getElementById('portfolio-grid');
+  if (grid) {
+    grid.addEventListener('click', event => {
+      const card = event.target.closest('.portfolio-card');
+      if (!card || !grid.contains(card)) return;
+      event.preventDefault();
+      openModal(Number(card.dataset.projectCard));
     });
-  });
+  }
 }
 
 /* ═══════════════════════════════════════════════

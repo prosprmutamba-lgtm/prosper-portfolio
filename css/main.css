@@ -876,6 +876,7 @@ input, textarea, select {
   visibility: hidden;
   transition: opacity var(--dur-base), visibility var(--dur-base);
 }
+.modal-overlay[hidden] { display: none; }
 .modal-overlay:not([hidden]) {
   opacity: 1;
   visibility: visible;
