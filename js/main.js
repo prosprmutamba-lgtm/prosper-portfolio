@@ -563,7 +563,7 @@ function initContactForm() {
       const mailBody = encodeURIComponent(
         `Name: ${name.value}\nEmail: ${email.value}\nMessage: ${message.value}`
       );
-      window.location.href = `mailto:ghostdesignlab46@gmail.com?subject=Project Inquiry&body=${mailBody}`;
+      window.location.href = `mailto:prosprmutamba@gmail.com?subject=Project Inquiry&body=${mailBody}`;
     } finally {
       submit.classList.remove('loading');
       submit.disabled = false;

@@ -1,8 +1,12 @@
 # Ghost Design Lab — Portfolio Website
 
 **Founder:** Prosper Mutamba Joseph  
-**Email:** ghostdesignlab46@gmail.com  
-**LinkedIn:** https://www.linkedin.com/in/ghost-design-lab-394501415
+- **Email:** prosprmutamba@gmail.com
+- **Phone:** +256 785 036 488
+- **Location:** Kyaka II Refugee Settlement, Uganda
+- **LinkedIn:** https://www.linkedin.com/in/prospr-mutamba-4a7674433/
+- **Instagram:** https://www.instagram.com/josephprospermutamba/
+- **TikTok:** https://www.tiktok.com/@prospermutambajoseph
 
 ---
 
@@ -341,5 +345,9 @@ Open `css/main.css` and find the `:root` block at the top:
 ## 📧 Contact
 
 **Prosper Mutamba Joseph**  
-ghostdesignlab46@gmail.com  
-https://www.linkedin.com/in/ghost-design-lab-394501415
+prosprmutamba@gmail.com
++256 785 036 488
+Kyaka II Refugee Settlement, Uganda
+https://www.linkedin.com/in/prospr-mutamba-4a7674433/
+https://www.instagram.com/josephprospermutamba/
+https://www.tiktok.com/@prospermutambajoseph
