@@ -537,7 +537,7 @@ function initContactForm() {
     // 1. Create a free account at https://formspree.io
     // 2. Create a form and get your endpoint (e.g. https://formspree.io/f/xxxxxabc)
     // 3. Replace the URL below:
-    const FORM_ENDPOINT = 'https://formspree.io/f/mlgkpgwp';
+    const FORM_ENDPOINT = 'https://formspree.io/f/mljnoqee';
 
     try {
       const res = await fetch(FORM_ENDPOINT, {
