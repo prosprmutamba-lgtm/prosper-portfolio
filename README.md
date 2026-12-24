@@ -36,12 +36,7 @@ ghost-design-lab/
 │   │
 │   └── images/
 │       ├── portfolio/
-│       │   ├── project-01.jpg  ← Portfolio project 1
-│       │   ├── project-02.jpg  ← Portfolio project 2
-│       │   ├── project-03.jpg  ← …
-│       │   ├── project-04.jpg
-│       │   ├── project-05.jpg
-│       │   └── project-06.jpg
+│       │   └── project-01.jpg … project-22.jpg  ← 22 portfolio images
 │       │
 │       └── profile/
 │           ├── hero-photo.jpg  ← Your main photo (hero section)
@@ -68,7 +63,7 @@ Place in `/assets/images/profile/`:
 
 ### Portfolio Projects
 Place in `/assets/images/portfolio/`:
-- `project-01.jpg` through `project-06.jpg` (ideal: 1200×900px, 4:3 ratio)
+- `project-01.jpg` through `project-22.jpg` (ideal: 1200×900px, 4:3 ratio)
 - For featured projects (wide): 1600×900px (16:9 ratio)
 
 **Recommended formats:** JPG or WebP  
@@ -97,7 +92,7 @@ Open `index.html` and find the hero stats section:
 
 **Step 1 — Add your image:**
 ```
-assets/images/portfolio/project-07.jpg
+assets/images/portfolio/project-23.jpg
 ```
 
 **Step 2 — Add project data in `js/main.js`:**
@@ -105,10 +100,10 @@ assets/images/portfolio/project-07.jpg
 const PROJECTS = [
   // ... existing projects ...
   {
-    index: 6,
+    index: 22,
     name:  { en: "My New Project", fr: "Mon Nouveau Projet" },
     cat:   { en: "Logo Design", fr: "Création de Logo" },
-    img:   "assets/images/portfolio/project-07.jpg",
+    img:   "assets/images/portfolio/project-23.jpg",
     desc:  {
       en: "Description in English.",
       fr: "Description en français."
@@ -123,7 +118,7 @@ const PROJECTS = [
 <article class="portfolio-item" data-category="logo" data-index="6">
   <button class="portfolio-card" aria-label="Open project: My New Project">
     <div class="portfolio-img-wrap">
-      <img src="assets/images/portfolio/project-07.jpg" alt="My New Project" loading="lazy" />
+      <img src="assets/images/portfolio/project-23.jpg" alt="My New Project" loading="lazy" />
       <div class="portfolio-overlay">
         <span class="overlay-cta" data-key="portfolio_view">View Project</span>
       </div>

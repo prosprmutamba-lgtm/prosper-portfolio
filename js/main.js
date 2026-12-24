@@ -13,7 +13,7 @@ let testiTimer     = null;
 
 /* ─── PROJECT DATA ───────────────────────────── */
 /* HOW TO ADD A NEW PROJECT:
-   1. Add your image to /assets/images/portfolio/project-07.jpg
+   1. Add your image to /assets/images/portfolio/project-23.jpg
    2. Copy one object below and fill in your details
    3. Add a new <article> in index.html with the right data-category
    ────────────────────────────────────────────── */
@@ -21,69 +21,179 @@ const PROJECTS = [
   {
     index: 0,
     name:  { en: "Volta Energy", fr: "Volta Energy" },
-    cat:   { en: "Logo · Brand Identity", fr: "Logo · Identité de Marque" },
+    cat:   { en: "Logo · Brand Identity", fr: "Logo · Identité de marque" },
     img:   "assets/images/portfolio/project-01.jpg",
-    desc:  {
-      en: "Complete brand identity for a renewable energy startup. The project included logo design, color system, typography selection, stationery and brand guidelines for digital and print use.",
-      fr: "Identité de marque complète pour une startup d'énergie renouvelable. Le projet comprenait le logo, le système de couleurs, la sélection typographique, la papeterie et la charte graphique."
-    },
-    tags: ["Logo", "Brand", "Guidelines"],
+    desc:  { en: "A visual identity presentation for Volta Energy, pairing a clean-energy logo with electric-vehicle, digital-product and campaign mockups.", fr: "Présentation de l’identité visuelle de Volta Energy, associant un logo d’énergie propre à des maquettes de véhicules électriques, de produits numériques et de campagne." },
+    tags:  ["Brand Identity","Clean Energy","Digital Design"],
   },
   {
     index: 1,
     name:  { en: "Noir Collective", fr: "Noir Collective" },
-    cat:   { en: "Brand · UI/UX Design", fr: "Marque · Design UI/UX" },
+    cat:   { en: "Brand · UI/UX", fr: "Marque · UI/UX" },
     img:   "assets/images/portfolio/project-02.jpg",
-    desc:  {
-      en: "UI/UX redesign and brand system for a creative collective. Delivered Figma prototypes, design tokens and a comprehensive component library for their digital platforms.",
-      fr: "Refonte UI/UX et système de marque pour un collectif créatif. Livraison de prototypes Figma, tokens de design et bibliothèque de composants pour leurs plateformes numériques."
-    },
-    tags: ["UI/UX", "Figma", "Prototype"],
+    desc:  { en: "A dark-mode dashboard and responsive interface concept for Noir Collective, presented alongside its visual identity and design system.", fr: "Un concept de tableau de bord sombre et d’interface adaptative pour Noir Collective, accompagné de son identité visuelle et de son système de design." },
+    tags:  ["UI/UX","Dashboard","Design System"],
   },
   {
     index: 2,
     name:  { en: "Bloom Studio", fr: "Bloom Studio" },
-    cat:   { en: "Social Media Design", fr: "Design Réseaux Sociaux" },
+    cat:   { en: "Social Media Design", fr: "Visuels pour les réseaux sociaux" },
     img:   "assets/images/portfolio/project-03.jpg",
-    desc:  {
-      en: "Social media design system for a beauty brand. Created a suite of Instagram, Facebook and LinkedIn templates that increased engagement by 40% in the first month.",
-      fr: "Système de design réseaux sociaux pour une marque beauté. Création de templates Instagram, Facebook et LinkedIn qui ont augmenté l'engagement de 40% dès le premier mois."
-    },
-    tags: ["Instagram", "Facebook", "Templates"],
+    desc:  { en: "A pastel-pink beauty identity for Bloom Studio, shown through skincare packaging, product storytelling and campaign layouts.", fr: "Une identité beauté rose poudré pour Bloom Studio, présentée à travers des emballages de soins, des visuels produits et des compositions de campagne." },
+    tags:  ["Beauty","Packaging","Campaign"],
   },
   {
     index: 3,
     name:  { en: "Apex Sports", fr: "Apex Sports" },
-    cat:   { en: "Logo Design", fr: "Création de Logo" },
+    cat:   { en: "Logo Design", fr: "Création de logo" },
     img:   "assets/images/portfolio/project-04.jpg",
-    desc:  {
-      en: "Bold, dynamic logo design for a sports apparel brand. The emblem communicates strength and movement, working seamlessly across apparel, digital and signage.",
-      fr: "Logo fort et dynamique pour une marque de vêtements sportifs. L'emblème communique force et mouvement, et fonctionne parfaitement sur les vêtements, le digital et l'affichage."
-    },
-    tags: ["Emblem", "Apparel", "Branding"],
+    desc:  { en: "An athletic identity for Apex Sports, with a bold emblem applied to apparel, footwear, packaging and campaign graphics.", fr: "Une identité sportive pour Apex Sports, avec un emblème affirmé décliné sur des vêtements, des chaussures, des emballages et des visuels de campagne." },
+    tags:  ["Logo","Sportswear","Brand Identity"],
   },
   {
     index: 4,
     name:  { en: "Maison Noir", fr: "Maison Noir" },
-    cat:   { en: "Print Design", fr: "Design Print" },
+    cat:   { en: "Print Design", fr: "Design imprimé" },
     img:   "assets/images/portfolio/project-05.jpg",
-    desc:  {
-      en: "Editorial print design for a luxury fashion house. Included lookbook layout, business stationery, hangtags and packaging design — all print-ready at CMYK precision.",
-      fr: "Design print éditorial pour une maison de mode de luxe. Comprend le lookbook, la papeterie, les étiquettes et le design des emballages — tous livrés prêts pour impression en CMYK."
-    },
-    tags: ["Lookbook", "Packaging", "Editorial"],
+    desc:  { en: "A luxury fashion identity for Maison Noir, combining black-and-gold typography, apparel layouts, packaging and editorial applications.", fr: "Une identité de mode de luxe pour Maison Noir, mêlant typographie noire et dorée, maquettes de vêtements, emballages et supports éditoriaux." },
+    tags:  ["Fashion","Editorial","Packaging"],
   },
   {
     index: 5,
-    name:  { en: "Kinetic Reels", fr: "Kinetic Reels" },
-    cat:   { en: "Video Editing", fr: "Montage Vidéo" },
+    name:  { en: "KIKAPO Prize — Winner Certificate", fr: "KIKAPO Prize — Certificat de lauréat" },
+    cat:   { en: "Print Design", fr: "Design de certificat" },
     img:   "assets/images/portfolio/project-06.jpg",
-    desc:  {
-      en: "Brand films and motion graphics for a production agency. Edited high-impact reels for social media, corporate presentations and event showcases using Premiere Pro and After Effects.",
-      fr: "Films de marque et motion graphics pour une agence de production. Montage de reels impactants pour les réseaux sociaux, présentations corporate et événements avec Premiere Pro."
-    },
-    tags: ["Premiere Pro", "Motion", "Reels"],
+    desc:  { en: "A winner certificate design for UBUCHANGE’s KIKAPO Prize, with clear fields for the recipient, award purpose and prize amount.", fr: "Un certificat de lauréat pour le KIKAPO Prize d’UBUCHANGE, avec des champs dédiés au bénéficiaire, au motif et au montant du prix." },
+    tags:  ["Certificate","Layout","KIKAPO Prize"],
   },
+  {
+    index: 6,
+    name:  { en: "International Day of Persons with Disabilities", fr: "Journée internationale des personnes handicapées" },
+    cat:   { en: "Social Media Design", fr: "Visuel pour les réseaux sociaux" },
+    img:   "assets/images/portfolio/project-07.jpg",
+    desc:  { en: "An awareness poster for the International Day of Persons with Disabilities, highlighting accessibility, dignity and participation.", fr: "Une affiche de sensibilisation pour la Journée internationale des personnes handicapées, mettant en avant l’accessibilité, la dignité et la participation." },
+    tags:  ["Awareness","Inclusion","Poster"],
+  },
+  {
+    index: 7,
+    name:  { en: "Graduation Day Reminder", fr: "Rappel de la journée de remise des diplômes" },
+    cat:   { en: "Social Media Design", fr: "Visuel pour les réseaux sociaux" },
+    img:   "assets/images/portfolio/project-08.jpg",
+    desc:  { en: "A graduation-day announcement celebrating learners and sharing the event time and arrival reminder.", fr: "Une annonce de remise des diplômes qui célèbre les apprenants et précise l’horaire ainsi qu’un rappel pour l’arrivée." },
+    tags:  ["Event Campaign","Education","Poster"],
+  },
+  {
+    index: 8,
+    name:  { en: "KIKAPO Award Campaign", fr: "Campagne KIKAPO Award" },
+    cat:   { en: "Social Media Design", fr: "Visuels pour les réseaux sociaux" },
+    img:   "assets/images/portfolio/project-09.jpg",
+    desc:  { en: "A campaign poster presenting KIKAPO Award dates, prize information and details for people who want to participate.", fr: "Une affiche de campagne présentant les dates du KIKAPO Award, les prix et les informations pour participer." },
+    tags:  ["Campaign","Competition","Poster"],
+  },
+  {
+    index: 9,
+    name:  { en: "KIKAPO Quality Control Countdown", fr: "Compte à rebours KIKAPO — Contrôle qualité" },
+    cat:   { en: "Social Media Design", fr: "Visuel pour les réseaux sociaux" },
+    img:   "assets/images/portfolio/project-10.jpg",
+    desc:  { en: "A one-day countdown poster for the KIKAPO Award quality-control review, pairing a handmade basket with event details.", fr: "Une affiche de compte à rebours annonçant le contrôle qualité du KIKAPO Award, avec un panier artisanal et les détails de l’événement." },
+    tags:  ["Countdown","Product","Campaign"],
+  },
+  {
+    index: 10,
+    name:  { en: "Come Wearing Your Aprons!", fr: "Venez avec vos tabliers !" },
+    cat:   { en: "Social Media Design", fr: "Visuel pour les réseaux sociaux" },
+    img:   "assets/images/portfolio/project-11.jpg",
+    desc:  { en: "A practical graduation-day reminder asking UBUCHANGE learners to wear their aprons and celebrate their achievements.", fr: "Un rappel pratique pour la remise des diplômes : les apprenants d’UBUCHANGE sont invités à porter leur tablier et à célébrer leurs réussites." },
+    tags:  ["Event Reminder","Training","Poster"],
+  },
+  {
+    index: 11,
+    name:  { en: "Christmas Greetings 2026", fr: "Vœux de Noël 2026" },
+    cat:   { en: "Social Media Design", fr: "Visuel pour les réseaux sociaux" },
+    img:   "assets/images/portfolio/project-12.jpg",
+    desc:  { en: "A Christmas greeting from UBUCHANGE centered on community, creativity and shared progress.", fr: "Un message de Noël d’UBUCHANGE autour de la communauté, de la créativité et du progrès collectif." },
+    tags:  ["Holiday Campaign","Community","Social Post"],
+  },
+  {
+    index: 12,
+    name:  { en: "Welcome 2027", fr: "Bienvenue 2027" },
+    cat:   { en: "Social Media Design", fr: "Visuel pour les réseaux sociaux" },
+    img:   "assets/images/portfolio/project-13.jpg",
+    desc:  { en: "A New Year 2027 greeting from UBUCHANGE celebrating new opportunities, creativity and community.", fr: "Un message du Nouvel An 2027 d’UBUCHANGE célébrant les nouvelles possibilités, la créativité et la communauté." },
+    tags:  ["New Year","Community","Social Post"],
+  },
+  {
+    index: 13,
+    name:  { en: "Your Talent Can Change the World", fr: "Ton talent peut changer le monde" },
+    cat:   { en: "Social Media Design", fr: "Visuel pour les réseaux sociaux" },
+    img:   "assets/images/portfolio/project-14.jpg",
+    desc:  { en: "A learner-focused campaign poster connecting practical skills and creativity with confidence and opportunity.", fr: "Une affiche de campagne destinée aux apprenants, qui relie compétences pratiques et créativité à la confiance et aux opportunités." },
+    tags:  ["Skills Training","Creative Learning","Campaign"],
+  },
+  {
+    index: 14,
+    name:  { en: "From Banana Bark to Beautiful Creations", fr: "De l’écorce de bananier à de belles créations" },
+    cat:   { en: "Social Media Design", fr: "Visuel pour les réseaux sociaux" },
+    img:   "assets/images/portfolio/project-15.jpg",
+    desc:  { en: "A story poster about transforming banana bark into handmade creations, featuring artisan Kalonda Blandine.", fr: "Une affiche récit sur la transformation de l’écorce de bananier en créations artisanales, mettant en avant l’artisane Kalonda Blandine." },
+    tags:  ["Artisan Story","Banana Fiber","Campaign"],
+  },
+  {
+    index: 15,
+    name:  { en: "Woven Basket Product Spotlight", fr: "Focus produit — Paniers tressés" },
+    cat:   { en: "Social Media Design", fr: "Visuel pour les réseaux sociaux" },
+    img:   "assets/images/portfolio/project-16.jpg",
+    desc:  { en: "A product spotlight showing handmade woven baskets and the natural texture of banana-fiber craft.", fr: "Un visuel produit présentant des paniers tressés à la main et la texture naturelle de l’artisanat en fibre de bananier." },
+    tags:  ["Product Photography","Handmade","Banana Fiber"],
+  },
+  {
+    index: 16,
+    name:  { en: "Learning and Making Together", fr: "Apprendre et créer ensemble" },
+    cat:   { en: "Social Media Design", fr: "Visuel pour les réseaux sociaux" },
+    img:   "assets/images/portfolio/project-17.jpg",
+    desc:  { en: "A behind-the-scenes workshop image showing UBUCHANGE learners and makers working together on handmade products.", fr: "Une image d’atelier montrant les apprenants et artisanes d’UBUCHANGE travailler ensemble à la fabrication de produits faits main." },
+    tags:  ["Workshop","Community","Artisan Skills"],
+  },
+  {
+    index: 17,
+    name:  { en: "From Raw Material to Handmade Products", fr: "De la matière première aux produits artisanaux" },
+    cat:   { en: "Social Media Design", fr: "Visuel pour les réseaux sociaux" },
+    img:   "assets/images/portfolio/project-18.jpg",
+    desc:  { en: "An educational infographic tracing banana bark from collection and preparation to finished handmade products.", fr: "Une infographie pédagogique qui suit l’écorce de bananier, de sa collecte et sa préparation jusqu’aux produits artisanaux finis." },
+    tags:  ["Infographic","Process","Sustainable Craft"],
+  },
+  {
+    index: 18,
+    name:  { en: "More Than Just Learning a Skill", fr: "Bien plus qu’un simple apprentissage" },
+    cat:   { en: "Social Media Design", fr: "Visuel pour les réseaux sociaux" },
+    img:   "assets/images/portfolio/project-19.jpg",
+    desc:  { en: "A trainer profile about Sophia Blessing and how practical basket-making skills can build confidence and income opportunities.", fr: "Un portrait de la formatrice Sophia Blessing et de la façon dont le tressage de paniers peut renforcer la confiance et ouvrir des possibilités de revenus." },
+    tags:  ["Trainer Profile","Skills","Artisan Training"],
+  },
+  {
+    index: 19,
+    name:  { en: "Creating Opportunities Through Creativity", fr: "Créer des opportunités grâce à la créativité" },
+    cat:   { en: "Social Media Design", fr: "Visuel pour les réseaux sociaux" },
+    img:   "assets/images/portfolio/project-20.jpg",
+    desc:  { en: "A campaign story showing how creativity and practical skills can turn local materials into livelihood opportunities.", fr: "Un récit de campagne montrant comment la créativité et les compétences pratiques peuvent transformer des matières locales en opportunités de revenus." },
+    tags:  ["Creative Economy","Artisan Skills","Campaign"],
+  },
+  {
+    index: 20,
+    name:  { en: "Learning Through Creativity — Cohort 6", fr: "Apprendre par la créativité — Cohorte 6" },
+    cat:   { en: "Social Media Design", fr: "Visuel pour les réseaux sociaux" },
+    img:   "assets/images/portfolio/project-21.jpg",
+    desc:  { en: "A Cohort 6 poster introducing hands-on creative-skills training at Bwizibera Centre, New Congo.", fr: "Une affiche de la Cohorte 6 présentant une formation pratique aux compétences créatives au centre Bwizibera, à New Congo." },
+    tags:  ["Cohort 6","Practical Skills","Training"],
+  },
+  {
+    index: 21,
+    name:  { en: "Education Grows When We Share", fr: "Le savoir grandit quand on le partage" },
+    cat:   { en: "Social Media Design", fr: "Visuel pour les réseaux sociaux" },
+    img:   "assets/images/portfolio/project-22.jpg",
+    desc:  { en: "A quote graphic featuring Kalonda Blandine on sharing knowledge and helping communities move forward.", fr: "Un visuel citation avec Kalonda Blandine sur le partage du savoir et le développement des communautés." },
+    tags:  ["Quote Graphic","Community","Education"],
+  }
 ];
 
 /* ═══════════════════════════════════════════════
@@ -278,6 +388,22 @@ function setLang(lang, animate = true) {
     }
   });
 
+  // Translate project card titles and captions
+  document.querySelectorAll('[data-project-title]').forEach(el => {
+    const project = PROJECTS[Number(el.dataset.projectTitle)];
+    if (project) el.textContent = project.name[lang];
+  });
+  document.querySelectorAll('[data-project-caption]').forEach(el => {
+    const project = PROJECTS[Number(el.dataset.projectCaption)];
+    if (project) el.textContent = project.desc[lang];
+  });
+  document.querySelectorAll('[data-project-card]').forEach(button => {
+    const project = PROJECTS[Number(button.dataset.projectCard)];
+    if (project) {
+      const prefix = lang === 'fr' ? 'Ouvrir le projet' : 'Open project';
+      button.setAttribute('aria-label', prefix + ': ' + project.name[lang] + ' — ' + project.cat[lang]);
+    }
+  });
   // Update active lang buttons
   document.querySelectorAll('.lang-btn').forEach(btn => {
     const active = btn.dataset.lang === lang;
