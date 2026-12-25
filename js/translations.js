@@ -24,7 +24,7 @@ const TRANSLATIONS = {
     nav_hire:     "Hire Me",
 
     /* Hero */
-    hero_eyebrow:       "Creative Design Studio",
+    hero_eyebrow:       "Communication Officer - Graphic Designer",
     hero_sub:           "Crafting identities that command attention.\nDesigning futures that leave a mark.",
     hero_cta_projects:  "View Projects",
     hero_cta_contact:   "Get in Touch",
@@ -99,12 +99,12 @@ const TRANSLATIONS = {
     skills_label:    "Toolkit",
     skills_title:    "Tools &\nexpertise",
     skills_software: "Software",
-    skills_expertise:"Expertise Level",
-    skill_logo:   "Logo Design",
-    skill_brand:  "Brand Identity",
-    skill_uiux:   "UI/UX Design",
-    skill_social: "Social Media",
-    skill_video:  "Video Editing",
+    skills_expertise:"Core Competencies",
+    skill_logo:   "Communication and Content",
+    skill_brand:  "Graphic Design",
+    skill_uiux:   "Activity Photography",
+    skill_social: "Photo Editing and Retouching",
+    skill_video:  "Video Production and Short-form Content",
 
     /* Testimonials */
     testi_label: "Testimonials",
@@ -158,7 +158,7 @@ const TRANSLATIONS = {
     nav_hire:     "Me Recruter",
 
     /* Hero */
-    hero_eyebrow:       "Studio de Design Créatif",
+    hero_eyebrow:       "Chargé de communication - Graphiste",
     hero_sub:           "Créer des identités qui s'imposent.\nDesigner des futurs qui laissent une trace.",
     hero_cta_projects:  "Voir les Projets",
     hero_cta_contact:   "Me Contacter",
@@ -233,12 +233,12 @@ const TRANSLATIONS = {
     skills_label:    "Outils",
     skills_title:    "Outils &\nexpertise",
     skills_software: "Logiciels",
-    skills_expertise:"Niveau d'Expertise",
-    skill_logo:   "Création de Logo",
-    skill_brand:  "Identité de Marque",
-    skill_uiux:   "Design UI/UX",
-    skill_social: "Réseaux Sociaux",
-    skill_video:  "Montage Vidéo",
+    skills_expertise:"Compétences clés",
+    skill_logo:   "Communication et contenu",
+    skill_brand:  "Design graphique",
+    skill_uiux:   "Photographie des activités",
+    skill_social: "Retouche photo",
+    skill_video:  "Production vidéo et formats courts",
 
     /* Testimonials */
     testi_label: "Témoignages",
