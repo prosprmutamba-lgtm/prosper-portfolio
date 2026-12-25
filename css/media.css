@@ -1,0 +1,43 @@
+/* Responsive media portfolio: independent file so the media layout is reliably loaded on phones. */
+#media.media-section { padding: clamp(64px, 9vw, 120px) 0; overflow: hidden; }
+#media .container { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+#media .section-header { max-width: 760px; margin: 0 auto 42px; text-align: center; }
+#media .section-title { margin: 12px 0 0; }
+#media .media-intro { max-width: 650px; margin: 16px auto 0; color: #766d62; font-size: 1rem; line-height: 1.7; }
+#media .media-collab { margin: 14px auto 0; max-width: 680px; color: #766d62; font-size: .9rem; line-height: 1.6; }
+#media .media-collab a { color: #9a5c00; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+#media .media-group { margin-top: 48px; }
+#media .media-group-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+#media .media-group-heading h3 { margin: 0; color: #21170f; font: 700 clamp(1.25rem, 2.4vw, 1.8rem)/1.2 var(--font-display, inherit); }
+#media .media-group-heading > span { flex: 0 0 auto; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: #f3a000; color: #21170f; font-weight: 700; }
+#media .media-grid { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+#media .photo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#media a.media-card { display: flex !important; min-width: 0; flex-direction: column; overflow: hidden; border: 1px solid rgba(35,23,13,.14); border-radius: 16px; background: #fffdf7; color: #21170f; text-decoration: none; box-shadow: 0 5px 18px rgba(35,23,13,.06); }
+#media .media-thumb { position: relative; display: grid; place-items: center; min-height: 150px; overflow: hidden; }
+#media .video-thumb { background: radial-gradient(circle at 75% 20%, rgba(255,177,28,.5), transparent 35%), linear-gradient(145deg,#21170f,#49301a); }
+#media .photo-thumb { background: radial-gradient(circle at 30% 25%,rgba(255,255,255,.5),transparent 28%),linear-gradient(145deg,#f3a000,#db7d11); }
+#media .play-mark { display: grid; place-items: center; width: 48px; height: 48px; padding-left: 3px; border: 1px solid rgba(255,255,255,.75); border-radius: 50%; background: rgba(24,18,12,.55); color: white; font-size: 1.1rem; }
+#media .photo-mark { color: #fff8e9; font-size: 2.5rem; }
+#media .media-platform { position: absolute; top: 10px; left: 10px; padding: 5px 9px; border-radius: 999px; background: #fffdf7; color: #21170f; font-size: .7rem; font-weight: 700; }
+#media .media-meta { display: grid; gap: 7px; padding: 14px; }
+#media .media-type { color: #9a5c00; font-size: .65rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+#media .media-meta strong { color: #21170f; font: 700 .96rem/1.35 var(--font-display, inherit); }
+#media .media-open { margin-top: 2px; color: #665849; font-size: .8rem; font-weight: 600; }
+#media .account-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
+#media .account-link { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 15px 17px; border: 1px solid rgba(35,23,13,.15); border-radius: 13px; background: #fffdf7; color: #21170f; font-weight: 600; text-decoration: none; }
+#media a.media-card:hover, #media .account-link:hover { border-color: #f3a000; transform: translateY(-2px); }
+@media (max-width: 760px) {
+  #media.media-section { padding: 56px 0; }
+  #media .container { width: calc(100% - 32px); }
+  #media .section-header { margin-bottom: 32px; }
+  #media .media-group { margin-top: 34px; }
+  #media .media-grid, #media .photo-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+  #media .media-thumb { min-height: 120px; }
+  #media .media-meta { padding: 11px; }
+  #media .account-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 420px) {
+  #media .media-grid, #media .photo-grid { grid-template-columns: minmax(0,1fr); }
+  #media .media-thumb { min-height: 175px; }
+  #media .media-meta { padding: 14px; }
+}
