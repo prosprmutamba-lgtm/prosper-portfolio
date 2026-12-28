@@ -467,6 +467,13 @@ function initPortfolio() {
   const filterBtns = document.querySelectorAll('.filter-btn');
   const items      = document.querySelectorAll('.portfolio-item');
 
+  // Start with every project visible. The scroll-reveal observer is an
+  // enhancement only; it must not leave the whole grid clipped on load.
+  items.forEach(item => {
+    item.classList.remove('hidden');
+    item.classList.add('visible');
+  });
+
   filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
       const filter = btn.dataset.filter;
