@@ -748,10 +748,10 @@ function initParallax() {
    SEASONAL HOLIDAY DECORATIONS
    ═══════════════════════════════════════════════ */
 function initHolidayDecorations() {
-  const month = new Date().getMonth();
-  const day = new Date().getDate();
-  const inHolidaySeason = (month === 10 && day >= 20) || month === 11 || (month === 0 && day <= 7);
-  if (!inHolidaySeason) return;
+  const now = new Date();
+  const startsAt = new Date(2027, 0, 1);
+  const endsAt = new Date(2027, 0, 8);
+  if (now < startsAt || now >= endsAt) return;
 
   const toggle = document.getElementById('holiday-toggle');
   if (!toggle) return;
