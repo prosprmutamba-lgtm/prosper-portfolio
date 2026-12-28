@@ -745,6 +745,35 @@ function initParallax() {
 }
 
 /* ═══════════════════════════════════════════════
+   SEASONAL HOLIDAY DECORATIONS
+   ═══════════════════════════════════════════════ */
+function initHolidayDecorations() {
+  const month = new Date().getMonth();
+  const day = new Date().getDate();
+  const inHolidaySeason = (month === 10 && day >= 20) || month === 11 || (month === 0 && day <= 7);
+  if (!inHolidaySeason) return;
+
+  const toggle = document.getElementById('holiday-toggle');
+  if (!toggle) return;
+  document.body.classList.add('holiday-season');
+
+  const icon = toggle.querySelector('[aria-hidden="true"]');
+  const updateToggle = paused => {
+    document.body.classList.toggle('holiday-paused', paused);
+    toggle.setAttribute('aria-pressed', String(paused));
+    const label = currentLang === 'fr'
+      ? (paused ? 'Reprendre les animations de Noël' : 'Mettre en pause les animations de Noël')
+      : (paused ? 'Resume holiday animations' : 'Pause holiday animations');
+    toggle.setAttribute('aria-label', label);
+    toggle.title = label;
+    if (icon) icon.textContent = paused ? '▶' : 'Ⅱ';
+  };
+
+  updateToggle(false);
+  toggle.addEventListener('click', () => updateToggle(!document.body.classList.contains('holiday-paused')));
+}
+
+/* ═══════════════════════════════════════════════
    INIT ALL
    ═══════════════════════════════════════════════ */
 document.addEventListener('DOMContentLoaded', () => {
@@ -752,6 +781,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initCursor();
   initNav();
   initLang();
+  initHolidayDecorations();
   initScrollReveal();
   initPortfolio();
   initModal();
